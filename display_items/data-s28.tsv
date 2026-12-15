@@ -1,0 +1,10 @@
+individual	group	subgroup	disp_years_on	years_from_onset	uchl1	fold_change_vs_first_sample
+24	healthyD178N		0	-8.1	315	1
+24	healthyD178N		1	-7.1	332	1.053968253968254
+26	healthyD178N		0	-7.8	630	1
+26	healthyD178N		1	-6.8	779	1.2365079365079366
+26	healthyD178N		1	-6.8	607	0.9634920634920635
+26	healthyD178N		3.3	-4.4	905	1.4365079365079365
+26	healthyD178N		4.7	-3	772	1.2253968253968255
+26	healthyD178N		6.3	-1.4	816	1.2952380952380953
+26	healthyD178N		7.3	-0.4	798	1.2666666666666666

@@ -1,0 +1,51 @@
+name	title
+s01	Limma differential abundance results for all protein groups and comparisons (Figures 1A-D and 2A). l2fc = log2 fold change, test vs. reference group.
+s02	TMT peptide-level data: summed AUC (sumauc), intensity floored at the minimum non-zero value, and ratio to the bridge channel (r2b), per peptide and sample.
+s03	TMT gene-level abundance per sample: geometric mean of peptide ratios to the bridge channel (normed) and number of peptides (n_peps), including the DBRIDGE bridge channels. Basis of Figures 1A-F and 2.
+s04	TMT NEFL abundance: individual values (Figure 1E).
+s05	TMT NEFL abundance: group mean and 95% CI (Figure 1E).
+s06	TMT UCHL1 abundance: individual values (Figure 1F).
+s07	TMT UCHL1 abundance: group mean and 95% CI (Figure 1F).
+s08	TMT NEFL abundance, D178N cis-V vs. cis-M: individual values (Figure 2B).
+s09	TMT NEFL abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2B).
+s10	TMT NEFM abundance, D178N cis-V vs. cis-M: individual values (Figure 2C).
+s11	TMT NEFM abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2C).
+s12	TMT PRNP abundance, D178N cis-V vs. cis-M: individual values (Figure 2D).
+s13	TMT PRNP abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2D).
+s14	TMT UCHL1 abundance, D178N cis-V vs. cis-M: individual values (Figure 2E).
+s15	TMT UCHL1 abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2E).
+s16	TMT YWHAE abundance, D178N cis-V vs. cis-M: individual values (Figure 2F).
+s17	TMT YWHAE abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2F).
+s18	TMT YWHAH abundance, D178N cis-V vs. cis-M: individual values (Figure 2G).
+s19	TMT YWHAH abundance, D178N cis-V vs. cis-M: group mean and 95% CI (Figure 2G).
+s20	CSF UCHL1 (pg/mL) by group: individual values (Figure 3A).
+s21	CSF UCHL1 (pg/mL) by group: group mean and 95% CI (Figure 3A).
+s22	CSF UCHL1 (pg/mL), D178N cis-V vs. cis-M: group mean and 95% CI (Figure 3B).
+s23	CSF UCHL1, symptomatic D178N vs. npRPD: ROC curve points (Figure 3C).
+s24	CSF UCHL1, symptomatic D178N vs. npRPD: AUC with DeLong 95% CI (Figure 3C).
+s25	CSF UCHL1, symptomatic D178N vs. healthy D178N and HNV: ROC curve points (Figure 3D).
+s26	CSF UCHL1, symptomatic D178N vs. healthy D178N and HNV: AUC with DeLong 95% CI (Figure 3D).
+s27	CSF UCHL1 in non-converters, individual samples, including individuals with only one sample (Figure 3E). disp_years_on = obfuscated years from first sample.
+s28	CSF UCHL1 in converters, individual samples (Figure 3F).
+s29	CSF UCHL1 longitudinal summary (Figure 3E-F).
+s30	Wilcoxon rank-sum tests for CSF UCHL1 (Figures 3A-B).
+s31	CSF NfL (pg/mL) by group: individual values (Figure 4A).
+s32	CSF NfL (pg/mL) by group: group mean and 95% CI (Figure 4A).
+s33	CSF NfL (pg/mL), D178N cis-V vs. cis-M: group mean and 95% CI (Figure 4B).
+s34	CSF NfL, symptomatic D178N vs. npRPD: ROC curve points (Figure 4C).
+s35	CSF NfL, symptomatic D178N vs. npRPD: AUC with DeLong 95% CI (Figure 4C).
+s36	CSF NfL, symptomatic D178N vs. healthy D178N and HNV: ROC curve points (Figure 4D).
+s37	CSF NfL, symptomatic D178N vs. healthy D178N and HNV: AUC with DeLong 95% CI (Figure 4D).
+s38	CSF NfL in non-converters, individual samples, including individuals with only one sample (Figure 4E). disp_years_on = obfuscated years from first sample.
+s39	CSF NfL in converters, individual samples (Figure 4F).
+s40	CSF NfL longitudinal summary (Figure 4E-F).
+s41	Plasma NfL in non-converters, individual samples, including individuals with only one sample (Figure 4G). disp_years_on = obfuscated years from first sample.
+s42	Plasma NfL in converters, individual samples (Figure 4H).
+s43	Plasma NfL longitudinal summary (Figure 4G-H).
+s44	Wilcoxon rank-sum tests for CSF NfL (Figures 4A-B).
+s45	Linear models of log CSF and plasma NfL vs. true years from baseline in carriers (Figures 4E and 4G).
+s46	EP-QuIC number of positive replicates (fold change over baseline > 4) per sample and timepoint (Tables 2 and S1).
+s47	EP-QuIC replicate-level fluorescence and fold change over baseline. sample_id identifies replicate wells of the same CSF sample (random, specific to this table).
+s48	DM024 substrate EP-QuIC: well-level fluorescence, fold change over initial read, and positive call (> 4-fold). Control wells included.
+s49	DM024 substrate EP-QuIC: positive replicates (of 3) per sample at each non-initial timepoint (50 h where read, 66 h).
+s50	DM024 substrate EP-QuIC: number of samples with 0/3, 1/3, 2/3 or 3/3 positive replicates, by diagnostic group and timepoint.

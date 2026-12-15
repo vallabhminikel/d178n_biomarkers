@@ -1,0 +1,11 @@
+individual	group	subgroup	disp_years_on	years_from_onset	plasma_nfl	fold_change_vs_first_sample
+1	healthyD178N		0	-8.1	9.18	1
+1	healthyD178N		0.2	-7.9	8.42	0.9172113289760349
+1	healthyD178N		1	-7.1	5.4	0.5882352941176471
+4	healthyD178N		0	-7.8	8.81	1
+4	healthyD178N		0.3	-7.4	8.05	0.9137343927355278
+4	healthyD178N		1	-6.8	7.36	0.8354143019296254
+4	healthyD178N		3.3	-4.4	9.28	1.0533484676503972
+4	healthyD178N		4.7	-3	15	1.70261066969353
+4	healthyD178N		6.3	-1.4	24.5	2.7809307604994324
+4	healthyD178N		7.3	-0.4	20.6	2.3382519863791145

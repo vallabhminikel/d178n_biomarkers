@@ -1,0 +1,147 @@
+group	subgroup	codon129	fluid	analyte	csf_nfl
+D178Nsymp	D178N-129M	MV	CSF	NfL	188
+D178Nsymp	D178N-129M	MV	CSF	NfL	270
+D178Nsymp	D178N-129M	MM	CSF	NfL	399
+D178Nsymp	D178N-129V	MV	CSF	NfL	1742
+D178Nsymp	D178N-129V	VV	CSF	NfL	1924
+D178Nsymp	D178N-129V	MV	CSF	NfL	2155
+D178Nsymp	D178N-129V	VV	CSF	NfL	2362
+D178Nsymp	D178N-129V	VV	CSF	NfL	2511
+D178Nsymp	D178N-129V	VV	CSF	NfL	2578
+D178Nsymp	D178N-129V	VV	CSF	NfL	2640
+D178Nsymp	D178N-129V	MV	CSF	NfL	2823
+D178Nsymp	D178N-129M	MM	CSF	NfL	3061
+D178Nsymp	D178N-129V	MV	CSF	NfL	3200
+D178Nsymp	D178N-129V	MV	CSF	NfL	3518
+D178Nsymp	D178N-129V	MV	CSF	NfL	4229
+D178Nsymp	D178N-129M	MV	CSF	NfL	4506
+D178Nsymp	D178N-129M	MM	CSF	NfL	5182
+D178Nsymp	D178N-129M	MM	CSF	NfL	5542
+D178Nsymp	D178N-129M	MV	CSF	NfL	5799
+D178Nsymp	D178N-129M	MM	CSF	NfL	6241
+D178Nsymp	D178N-129M	MM	CSF	NfL	6466
+D178Nsymp	D178N-129M	MM	CSF	NfL	7110
+D178Nsymp	D178N-129M	MM	CSF	NfL	7659
+D178Nsymp	D178N-129M	MM	CSF	NfL	9347
+D178Nsymp	D178N-129M	MM	CSF	NfL	9678
+D178Nsymp	D178N-129M	MM	CSF	NfL	10327
+D178Nsymp	D178N-129M	MM	CSF	NfL	11344
+D178Nsymp	D178N-129M	MM	CSF	NfL	11864
+D178Nsymp	D178N-129M	MM	CSF	NfL	12136
+D178Nsymp	D178N-129M	MM	CSF	NfL	15282
+D178Nsymp	D178N-129M	MM	CSF	NfL	16341
+healthyD178N		MM	CSF	NfL	235
+healthyD178N		MM	CSF	NfL	251
+healthyD178N		MM	CSF	NfL	260
+healthyD178N		MM	CSF	NfL	285
+healthyD178N		MM	CSF	NfL	311
+healthyD178N		MM	CSF	NfL	322
+healthyD178N		MV	CSF	NfL	358
+healthyD178N		MV	CSF	NfL	364
+healthyD178N		MV	CSF	NfL	423
+healthyD178N		MV	CSF	NfL	432
+healthyD178N		MM	CSF	NfL	434
+healthyD178N		MV	CSF	NfL	436
+healthyD178N		MV	CSF	NfL	466
+healthyD178N		MV	CSF	NfL	487
+healthyD178N		MV	CSF	NfL	497
+healthyD178N		MV	CSF	NfL	531
+healthyD178N		MM	CSF	NfL	569
+healthyD178N		MV	CSF	NfL	571
+healthyD178N		MV	CSF	NfL	572
+healthyD178N		MV	CSF	NfL	615
+healthyD178N		MV	CSF	NfL	616
+healthyD178N		MV	CSF	NfL	645
+healthyD178N		MV	CSF	NfL	727
+healthyD178N		MV	CSF	NfL	892
+healthyD178N		MV	CSF	NfL	1385
+healthycontrol		MM	CSF	NfL	206
+healthycontrol		MM	CSF	NfL	243
+healthycontrol		MM	CSF	NfL	243
+healthycontrol		MM	CSF	NfL	316
+healthycontrol		MM	CSF	NfL	317
+healthycontrol		MM	CSF	NfL	322
+healthycontrol		MV	CSF	NfL	324
+healthycontrol		MV	CSF	NfL	337
+healthycontrol		MV	CSF	NfL	337
+healthycontrol		MM	CSF	NfL	353
+healthycontrol		MM	CSF	NfL	366
+healthycontrol		MV	CSF	NfL	368
+healthycontrol		MM	CSF	NfL	389
+healthycontrol		MM	CSF	NfL	393
+healthycontrol		MM	CSF	NfL	417
+healthycontrol		MM	CSF	NfL	421
+healthycontrol		MM	CSF	NfL	427
+healthycontrol		MM	CSF	NfL	444
+healthycontrol		MV	CSF	NfL	466
+healthycontrol		MM	CSF	NfL	471
+healthycontrol		MV	CSF	NfL	472
+healthycontrol		MM	CSF	NfL	474
+healthycontrol		MV	CSF	NfL	500
+healthycontrol		MM	CSF	NfL	518
+healthycontrol		MM	CSF	NfL	518
+healthycontrol		MM	CSF	NfL	518
+healthycontrol		MV	CSF	NfL	523
+healthycontrol		MV	CSF	NfL	563
+healthycontrol		MM	CSF	NfL	578
+healthycontrol		MM	CSF	NfL	596
+healthycontrol		MV	CSF	NfL	605
+healthycontrol		MV	CSF	NfL	607
+healthycontrol		MM	CSF	NfL	622
+healthycontrol		MM	CSF	NfL	626
+healthycontrol		MM	CSF	NfL	642
+healthycontrol		MM	CSF	NfL	646
+healthycontrol		MM	CSF	NfL	673
+healthycontrol		MM	CSF	NfL	681
+healthycontrol		MV	CSF	NfL	701
+healthycontrol		MM	CSF	NfL	721
+healthycontrol		MV	CSF	NfL	728
+healthycontrol		MV	CSF	NfL	739
+healthycontrol		MV	CSF	NfL	740
+healthycontrol		MM	CSF	NfL	741
+healthycontrol		MV	CSF	NfL	747
+healthycontrol		MM	CSF	NfL	765
+healthycontrol		MM	CSF	NfL	770
+healthycontrol		MM	CSF	NfL	777
+healthycontrol		MV	CSF	NfL	804
+healthycontrol		MV	CSF	NfL	810
+healthycontrol		MM	CSF	NfL	812
+healthycontrol		MV	CSF	NfL	825
+healthycontrol		MM	CSF	NfL	837
+healthycontrol		MV	CSF	NfL	852
+healthycontrol		MV	CSF	NfL	903
+healthycontrol		MM	CSF	NfL	910
+healthycontrol		MV	CSF	NfL	913
+healthycontrol		MV	CSF	NfL	914
+healthycontrol		MM	CSF	NfL	956
+healthycontrol		MV	CSF	NfL	1063
+npRPD			CSF	NfL	257
+npRPD			CSF	NfL	394
+npRPD			CSF	NfL	417
+npRPD			CSF	NfL	544
+npRPD			CSF	NfL	640
+npRPD			CSF	NfL	936
+npRPD			CSF	NfL	1089
+npRPD			CSF	NfL	1541
+npRPD			CSF	NfL	1944
+npRPD			CSF	NfL	2045
+npRPD			CSF	NfL	2080
+npRPD			CSF	NfL	2271
+npRPD			CSF	NfL	2458
+npRPD			CSF	NfL	2641
+npRPD			CSF	NfL	2731
+npRPD			CSF	NfL	2961
+npRPD			CSF	NfL	3985
+npRPD			CSF	NfL	4116
+npRPD			CSF	NfL	5122
+npRPD			CSF	NfL	6957
+npRPD			CSF	NfL	7111
+npRPD			CSF	NfL	7999
+npRPD			CSF	NfL	11578
+npRPD			CSF	NfL	11592
+npRPD			CSF	NfL	12390
+npRPD			CSF	NfL	15984
+npRPD			CSF	NfL	33212
+npRPD			CSF	NfL	33394
+npRPD			CSF	NfL	39072
+npRPD			CSF	NfL	56912

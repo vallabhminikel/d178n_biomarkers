@@ -1,0 +1,9 @@
+individual	group	subgroup	disp_years_on	years_from_onset	csf_nfl	fold_change_vs_first_sample
+12	healthyD178N		0	-7.8	571	1
+12	healthyD178N		1	-6.8	572	1.001751313485114
+12	healthyD178N		3.3	-4.4	615	1.0770577933450087
+12	healthyD178N		4.7	-3	727	1.2732049036777584
+12	healthyD178N		6.3	-1.4	892	1.5621716287215412
+12	healthyD178N		7.3	-0.4	1385	2.425569176882662
+17	healthyD178N		0	-8.1	260	1
+17	healthyD178N		1	-7.1	434	1.6692307692307693

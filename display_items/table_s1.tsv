@@ -1,0 +1,21 @@
+timepoint_h	breakdown	level	positive	indeterminate	negative	total
+48	group	D178Nsymp	14	6	11	31
+48	group	healthyD178N	0	5	20	25
+48	group	healthycontrol	0	3	10	13
+48	group	npRPD	0	5	14	19
+48	group	poscon	9	1	0	10
+48	D178Nsymp by subgroup	D178N-129M	4	5	11	20
+48	D178Nsymp by subgroup	D178N-129V	10	1	0	11
+66	group	D178Nsymp	24	4	3	31
+66	group	healthyD178N	17	4	4	25
+66	group	healthycontrol	9	3	1	13
+66	group	npRPD	12	6	1	19
+66	group	poscon	9	1	0	10
+66	D178Nsymp by subgroup	D178N-129M	14	3	3	20
+66	D178Nsymp by subgroup	D178N-129V	10	1	0	11
+42	D178Nsymp by sHaPrP RT-QuIC	Negative	3	2	7	12
+42	D178Nsymp by sHaPrP RT-QuIC	Positive	1	0	0	1
+42	D178Nsymp by sHaPrP RT-QuIC	not available	9	4	5	18
+42	D178Nsymp by codon 129	MM	4	3	9	16
+42	D178Nsymp by codon 129	MV	4	3	3	10
+42	D178Nsymp by codon 129	VV	5	0	0	5

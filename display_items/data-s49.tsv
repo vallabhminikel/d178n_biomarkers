@@ -1,0 +1,46 @@
+plate_number	sample	group	subgroup	timepoint_h	positive_replicates
+1	plate 1 CSF1	Non CJD	Alzheimer	66	0/3
+1	plate 1 CSF2	Non CJD	Alzheimer	66	0/3
+1	plate 1 CSF3	Non CJD	Alzheimer	66	0/3
+1	plate 1 CSF4	Non CJD	Vasc. Dementia	66	0/3
+1	plate 1 CSF5	Non CJD	Alzheimer	66	0/3
+1	plate 1 CSF6	Non CJD	Vasc. Dementia	66	0/3
+1	plate 1 CSF7	Non CJD	Alzheimer	66	0/3
+1	plate 1 CSF8	Non CJD	Parkinson	66	0/3
+1	plate 1 neg ctrl	neg ctrl		66	0/3
+1	plate 1 pos ctrl	pos ctrl		66	3/3
+2	plate 2 CSF1	E200K		66	3/3
+2	plate 2 CSF10	Non CJD		66	0/3
+2	plate 2 CSF11	Non CJD		66	0/3
+2	plate 2 CSF12	Non CJD		66	0/3
+2	plate 2 CSF13	Non CJD		66	0/3
+2	plate 2 CSF2	E200K		66	3/3
+2	plate 2 CSF3	E200K		66	3/3
+2	plate 2 CSF4	E200K		66	3/3
+2	plate 2 CSF5	E200K		66	3/3
+2	plate 2 CSF6	E200K		66	3/3
+2	plate 2 CSF7	Non CJD		66	0/3
+2	plate 2 CSF8	Non CJD		66	0/3
+2	plate 2 CSF9	Non CJD		66	0/3
+2	plate 2 neg ctrl	neg ctrl		66	0/3
+2	plate 2 pos ctrl	pos ctrl		66	3/3
+3	plate 3 CSF1	FFI		50	2/3
+3	plate 3 CSF2	Non CJD		50	0/3
+3	plate 3 CSF3	FFI		50	2/3
+3	plate 3 CSF4	FFI		50	1/3
+3	plate 3 CSF5	FFI		50	3/3
+3	plate 3 CSF6	GSS		50	1/3
+3	plate 3 CSF7	GSS		50	3/3
+3	plate 3 CSF8	sCJD		50	3/3
+3	plate 3 neg ctrl	neg ctrl		50	0/3
+3	plate 3 pos ctrl	pos ctrl		50	3/3
+3	plate 3 CSF1	FFI		66	2/3
+3	plate 3 CSF2	Non CJD		66	0/3
+3	plate 3 CSF3	FFI		66	3/3
+3	plate 3 CSF4	FFI		66	2/3
+3	plate 3 CSF5	FFI		66	3/3
+3	plate 3 CSF6	GSS		66	3/3
+3	plate 3 CSF7	GSS		66	3/3
+3	plate 3 CSF8	sCJD		66	3/3
+3	plate 3 neg ctrl	neg ctrl		66	0/3
+3	plate 3 pos ctrl	pos ctrl		66	3/3

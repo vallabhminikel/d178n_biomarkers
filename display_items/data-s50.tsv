@@ -1,0 +1,14 @@
+timepoint_h	group	samples_with_0/3	samples_with_1/3	samples_with_2/3	samples_with_3/3	total_samples
+50	FFI	0	1	2	1	4
+50	GSS	0	1	0	1	2
+50	Non CJD	1	0	0	0	1
+50	neg ctrl	1	0	0	0	1
+50	pos ctrl	0	0	0	1	1
+50	sCJD	0	0	0	1	1
+66	E200K	0	0	0	6	6
+66	FFI	0	0	2	2	4
+66	GSS	0	0	0	2	2
+66	Non CJD	16	0	0	0	16
+66	neg ctrl	3	0	0	0	3
+66	pos ctrl	0	0	0	3	3
+66	sCJD	0	0	0	1	1

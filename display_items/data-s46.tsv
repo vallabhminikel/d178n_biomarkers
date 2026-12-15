@@ -1,0 +1,295 @@
+group	subgroup	codon129	shaprp_rtquic	timepoint_h	positive_replicates	total_replicates
+D178Nsymp	D178N-129M	MM	Positive	42	3	3
+D178Nsymp	D178N-129M	MM		42	3	3
+D178Nsymp	D178N-129M	MM		42	2	3
+D178Nsymp	D178N-129M	MM		42	2	3
+D178Nsymp	D178N-129M	MV	Negative	42	1	3
+D178Nsymp	D178N-129M	MM		42	1	3
+D178Nsymp	D178N-129M	MM		42	1	3
+D178Nsymp	D178N-129M	MM	Negative	42	1	3
+D178Nsymp	D178N-129M	MM	Negative	42	0	3
+D178Nsymp	D178N-129M	MM	Negative	42	0	3
+D178Nsymp	D178N-129M	MV	Negative	42	0	3
+D178Nsymp	D178N-129M	MM	Negative	42	0	2
+D178Nsymp	D178N-129M	MM	Negative	42	0	3
+D178Nsymp	D178N-129M	MM		42	0	3
+D178Nsymp	D178N-129M	MV	Negative	42	0	3
+D178Nsymp	D178N-129M	MM		42	0	3
+D178Nsymp	D178N-129M	MM		42	0	3
+D178Nsymp	D178N-129M	MV	Negative	42	0	3
+D178Nsymp	D178N-129M	MM		42	0	3
+D178Nsymp	D178N-129M	MM		42	0	3
+D178Nsymp	D178N-129V	VV		42	3	3
+D178Nsymp	D178N-129V	MV	Negative	42	3	3
+D178Nsymp	D178N-129V	MV		42	3	3
+D178Nsymp	D178N-129V	VV		42	3	3
+D178Nsymp	D178N-129V	MV		42	3	3
+D178Nsymp	D178N-129V	VV		42	3	3
+D178Nsymp	D178N-129V	VV		42	3	3
+D178Nsymp	D178N-129V	VV	Negative	42	2	2
+D178Nsymp	D178N-129V	MV	Negative	42	2	3
+D178Nsymp	D178N-129V	MV		42	1	3
+D178Nsymp	D178N-129V	MV		42	1	3
+healthyD178N	D178N-129M	MM		42	1	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MV		42	0	2
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MM		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthyD178N	D178N-129M	MV		42	0	3
+healthycontrol		MV		42	1	3
+healthycontrol		MV		42	0	3
+healthycontrol		MM		42	0	3
+healthycontrol		MV		42	0	3
+healthycontrol		MM		42	0	3
+healthycontrol		MV		42	0	3
+healthycontrol		MM		42	0	3
+healthycontrol		MM		42	0	3
+healthycontrol		MM		42	0	3
+healthycontrol		MV		42	0	3
+healthycontrol		MV		42	0	3
+healthycontrol		MV		42	0	3
+healthycontrol		MV		42	0	3
+npRPD				42	1	3
+npRPD				42	1	3
+npRPD				42	1	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	2
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+npRPD				42	0	3
+poscon	E200K	MV		42	3	3
+poscon	sCJD			42	3	3
+poscon	sCJD			42	3	3
+poscon	sCJD	MM		42	3	3
+poscon	sCJD	MV		42	3	3
+poscon	sCJD			42	3	3
+poscon	sCJD			42	3	3
+poscon	sCJD			42	3	3
+poscon	sCJD			42	2	3
+poscon	sCJD	MM		42	1	3
+D178Nsymp	D178N-129M	MM	Positive	48	3	3
+D178Nsymp	D178N-129M	MM		48	3	3
+D178Nsymp	D178N-129M	MM		48	2	3
+D178Nsymp	D178N-129M	MM		48	2	3
+D178Nsymp	D178N-129M	MM	Negative	48	1	3
+D178Nsymp	D178N-129M	MV	Negative	48	1	3
+D178Nsymp	D178N-129M	MM		48	1	3
+D178Nsymp	D178N-129M	MM		48	1	3
+D178Nsymp	D178N-129M	MM	Negative	48	1	3
+D178Nsymp	D178N-129M	MM	Negative	48	0	3
+D178Nsymp	D178N-129M	MV	Negative	48	0	3
+D178Nsymp	D178N-129M	MM	Negative	48	0	2
+D178Nsymp	D178N-129M	MM	Negative	48	0	3
+D178Nsymp	D178N-129M	MM		48	0	3
+D178Nsymp	D178N-129M	MV	Negative	48	0	3
+D178Nsymp	D178N-129M	MM		48	0	3
+D178Nsymp	D178N-129M	MM		48	0	3
+D178Nsymp	D178N-129M	MV	Negative	48	0	3
+D178Nsymp	D178N-129M	MM		48	0	3
+D178Nsymp	D178N-129M	MM		48	0	3
+D178Nsymp	D178N-129V	VV		48	3	3
+D178Nsymp	D178N-129V	MV	Negative	48	3	3
+D178Nsymp	D178N-129V	MV		48	3	3
+D178Nsymp	D178N-129V	VV		48	3	3
+D178Nsymp	D178N-129V	MV		48	3	3
+D178Nsymp	D178N-129V	VV		48	3	3
+D178Nsymp	D178N-129V	VV		48	3	3
+D178Nsymp	D178N-129V	VV	Negative	48	2	2
+D178Nsymp	D178N-129V	MV		48	2	3
+D178Nsymp	D178N-129V	MV	Negative	48	2	3
+D178Nsymp	D178N-129V	MV		48	1	3
+healthyD178N	D178N-129M	MM		48	1	3
+healthyD178N	D178N-129M	MM		48	1	3
+healthyD178N	D178N-129M	MM		48	1	3
+healthyD178N	D178N-129M	MM		48	1	3
+healthyD178N	D178N-129M	MV		48	1	3
+healthyD178N	D178N-129M	MM		48	0	3
+healthyD178N	D178N-129M	MM		48	0	3
+healthyD178N	D178N-129M	MV		48	0	2
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MM		48	0	3
+healthyD178N	D178N-129M	MM		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthyD178N	D178N-129M	MV		48	0	3
+healthycontrol		MV		48	1	3
+healthycontrol		MM		48	1	3
+healthycontrol		MV		48	1	3
+healthycontrol		MM		48	0	3
+healthycontrol		MV		48	0	3
+healthycontrol		MM		48	0	3
+healthycontrol		MV		48	0	3
+healthycontrol		MM		48	0	3
+healthycontrol		MM		48	0	3
+healthycontrol		MV		48	0	3
+healthycontrol		MV		48	0	3
+healthycontrol		MV		48	0	3
+healthycontrol		MV		48	0	3
+npRPD				48	1	3
+npRPD				48	1	3
+npRPD				48	1	3
+npRPD				48	1	3
+npRPD				48	1	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	2
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+npRPD				48	0	3
+poscon	E200K	MV		48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD	MM		48	3	3
+poscon	sCJD	MV		48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD			48	3	3
+poscon	sCJD	MM		48	1	3
+D178Nsymp	D178N-129M	MM	Negative	66	3	3
+D178Nsymp	D178N-129M	MM	Positive	66	3	3
+D178Nsymp	D178N-129M	MM	Negative	66	3	3
+D178Nsymp	D178N-129M	MM	Negative	66	3	3
+D178Nsymp	D178N-129M	MV	Negative	66	2	3
+D178Nsymp	D178N-129M	MM	Negative	66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MV	Negative	66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MV	Negative	66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MM		66	2	3
+D178Nsymp	D178N-129M	MM	Negative	66	1	2
+D178Nsymp	D178N-129M	MM		66	1	3
+D178Nsymp	D178N-129M	MM		66	1	3
+D178Nsymp	D178N-129M	MV	Negative	66	0	3
+D178Nsymp	D178N-129M	MM		66	0	3
+D178Nsymp	D178N-129M	MM		66	0	3
+D178Nsymp	D178N-129V	VV		66	3	3
+D178Nsymp	D178N-129V	MV	Negative	66	3	3
+D178Nsymp	D178N-129V	MV		66	3	3
+D178Nsymp	D178N-129V	VV		66	3	3
+D178Nsymp	D178N-129V	MV		66	3	3
+D178Nsymp	D178N-129V	VV		66	3	3
+D178Nsymp	D178N-129V	VV		66	3	3
+D178Nsymp	D178N-129V	VV	Negative	66	2	2
+D178Nsymp	D178N-129V	MV		66	2	3
+D178Nsymp	D178N-129V	MV	Negative	66	2	3
+D178Nsymp	D178N-129V	MV		66	1	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MM		66	3	3
+healthyD178N	D178N-129M	MV		66	3	3
+healthyD178N	D178N-129M	MV		66	3	3
+healthyD178N	D178N-129M	MV		66	3	3
+healthyD178N	D178N-129M	MV		66	3	3
+healthyD178N	D178N-129M	MV		66	3	3
+healthyD178N	D178N-129M	MM		66	2	3
+healthyD178N	D178N-129M	MV		66	2	2
+healthyD178N	D178N-129M	MM		66	2	3
+healthyD178N	D178N-129M	MV		66	2	3
+healthyD178N	D178N-129M	MV		66	2	3
+healthyD178N	D178N-129M	MV		66	2	3
+healthyD178N	D178N-129M	MV		66	1	3
+healthyD178N	D178N-129M	MV		66	1	3
+healthyD178N	D178N-129M	MV		66	1	3
+healthyD178N	D178N-129M	MV		66	1	3
+healthyD178N	D178N-129M	MV		66	0	3
+healthyD178N	D178N-129M	MV		66	0	3
+healthyD178N	D178N-129M	MV		66	0	3
+healthyD178N	D178N-129M	MV		66	0	3
+healthycontrol		MV		66	3	3
+healthycontrol		MM		66	3	3
+healthycontrol		MV		66	3	3
+healthycontrol		MV		66	3	3
+healthycontrol		MM		66	2	3
+healthycontrol		MM		66	2	3
+healthycontrol		MV		66	2	3
+healthycontrol		MM		66	2	3
+healthycontrol		MV		66	2	3
+healthycontrol		MV		66	1	3
+healthycontrol		MV		66	1	3
+healthycontrol		MV		66	1	3
+healthycontrol		MM		66	0	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	3	3
+npRPD				66	2	3
+npRPD				66	2	3
+npRPD				66	2	3
+npRPD				66	2	3
+npRPD				66	1	2
+npRPD				66	1	3
+npRPD				66	1	3
+npRPD				66	1	3
+npRPD				66	1	3
+npRPD				66	1	3
+npRPD				66	0	3
+poscon	E200K	MV		66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD	MM		66	3	3
+poscon	sCJD	MV		66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD			66	3	3
+poscon	sCJD	MM		66	1	3
